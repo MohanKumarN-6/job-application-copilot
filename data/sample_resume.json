@@ -1,0 +1,9 @@
+{
+  "name": "Sample Candidate",
+  "target_roles": ["Support Engineer", "Technical Support Specialist", "API Support"],
+  "skills": [
+    "python", "sql", "rest apis", "postman", "curl", "json",
+    "webhooks", "har", "salesforce", "html", "css", "mysql"
+  ],
+  "experience_years": 1.5
+}

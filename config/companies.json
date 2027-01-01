@@ -1,0 +1,23 @@
+{
+  "greenhouse": [
+    "appsflyer",
+    "stripe",
+    "cloudflare",
+    "databricks",
+    "coinbase",
+    "reddit",
+    "discord",
+    "figma",
+    "verkada"
+  ],
+  "lever": [
+       "palantir"
+  ],
+  "ashby": [
+    "linear",
+    "notion",
+    "ramp",
+    "posthog",
+    "supabase"
+  ]
+}

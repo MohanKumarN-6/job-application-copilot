@@ -1,0 +1,18 @@
+[
+  {
+    "job_id": "AF-101",
+    "company": "AppsFlyer",
+    "title": "Support Engineer",
+    "location": "Bangalore",
+    "url": "https://example.com/jobs/af-101",
+    "description": "Troubleshoot REST APIs, webhooks, JSON payloads, SQL queries, and SDK logs for enterprise SaaS customers."
+  },
+  {
+    "job_id": "CT-204",
+    "company": "CloudMetrics",
+    "title": "Technical Support Engineer",
+    "location": "Remote",
+    "url": "https://example.com/jobs/ct-204",
+    "description": "Debug API integrations using Postman and cURL, write Python scripts for log parsing, and manage escalations in Salesforce."
+  }
+]

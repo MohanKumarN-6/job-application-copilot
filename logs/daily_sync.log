@@ -1,0 +1,44 @@
+Traceback (most recent call last):
+  File "C:\Users\MOHAN\job-application-copilot\src\fetcher.py", line 8, in <module>
+    from matcher import score_job
+  File "C:\Users\MOHAN\job-application-copilot\src\matcher.py", line 5, in <module>
+    from queue_db import get_connection, init_db, list_jobs, upsert_job
+ImportError: cannot import name 'list_jobs' from 'queue_db' (C:\Users\MOHAN\job-application-copilot\src\queue_db.py)
+Fetching 15 company boards + web search (max 45s)...
+  [Done] greenhouse:appsflyer (39 jobs)
+  [Done] greenhouse:discord (26 jobs)
+  [Done] greenhouse:coinbase (211 jobs)
+  [Done] web:technical support engineer (25 jobs)
+  [Done] web:support engineer (25 jobs)
+  [Done] web:application support (25 jobs)
+  [Done] greenhouse:reddit (167 jobs)
+  [Done] greenhouse:figma (152 jobs)
+  [Done] web:implementation engineer (25 jobs)
+  [Done] ashby:posthog (6 jobs)
+  [Done] web:integration engineer (25 jobs)
+  [Done] ashby:linear (31 jobs)
+  [Done] greenhouse:verkada (364 jobs)
+  [Done] greenhouse:stripe (720 jobs)
+  [Done] greenhouse:databricks (699 jobs)
+  [Done] ashby:notion (174 jobs)
+  [Done] ashby:ramp (178 jobs)
+  [Done] ashby:supabase (76 jobs)
+  [Done] greenhouse:cloudflare (536 jobs)
+  [Done] lever:palantir (315 jobs)
+
+Summary: Fetched=3814 | Bangalore=198 | <=3 Yrs & Tech Fit=105 | Passed Skill Gate=102 | From Web=100 | New Saved=1
+[7.7%] Wolken Software — Product support engineer (Bangalore, Karnataka)
+[3.8%] Appsflyer — Associate Support Engineer (Bangalore)
+[3.8%] Eastvantage — Salesforce Support Engineer (New Thippasandra, Bangalore)
+[3.8%] LogIQ Labs Pvt.Ltd. — Product Support Engineer (Bangalore, Karnataka)
+[3.8%] VY SYSTEMS PRIVATE LIMITED — Application Support (Bangalore, Karnataka)
+[3.8%] VY SYSTEMS PRIVATE LIMITED — Application Support with OCP (Bangalore, Karnataka)
+[3.8%] VY SYSTEMS PRIVATE LIMITED — Application Support with Observability (Bangalore, Karnataka)
+[3.8%] VY SYSTEMS PRIVATE LIMITED — Application support Engineer (Bangalore, Karnataka)
+[3.8%] Zyvka Global Services — Implementation engineer (Bangalore, Karnataka)
+[0.0%] Aditi Tech Consulting Private Limited — Application Support Engineer (Bangalore, Karnataka)
+[0.0%] Axi — Application Support Engineer (Bangalore, Karnataka)
+[0.0%] BETSOL — Technical Support Engineer (Bangalore, Karnataka)
+[0.0%] BETSOL — Technical Support Engineer (Bangalore, Karnataka)
+[0.0%] BRIGHT ESOURCING LLP — Desktop Support Engineer (Bangalore, Karnataka)
+[0.0%] Bayer — Azure Integration Engineer (Bangalore, Karnataka)
